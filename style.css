@@ -1,0 +1,131 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: #f0f4f8;
+  color: #2e2e2e;
+  scroll-behavior: smooth;
+  padding-bottom: 100px;
+}
+
+/* Header */
+header {
+  background: #003366;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Main Section */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Section Titles */
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #1a4d2e;
+  border-bottom: 2px solid #1a4d2e;
+  padding-bottom: 0.25rem;
+}
+
+/* Articles */
+article {
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  cursor: pointer;
+}
+
+article:hover {
+  transform: scale(1.01);
+  background-color: #f9fcff;
+}
+
+article h3 {
+  color: #003366;
+  margin-bottom: 1rem;
+}
+
+article h4 {
+  margin-top: 1rem;
+  color: #006699;
+}
+
+ul, p {
+  margin-bottom: 0.5rem;
+}
+
+ul ul {
+  margin-left: 1.5rem;
+}
+
+ul li {
+  list-style-type: disc;
+  margin-left: 1rem;
+}
+
+/* Collapsible Indicators */
+article.collapsible h3::after {
+  content: "▼";
+  float: right;
+  font-size: 1rem;
+  transform: rotate(0);
+  transition: transform 0.3s ease;
+}
+
+article.collapsible.collapsed h3::after {
+  transform: rotate(-90deg);
+}
+
+/* Footer */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    padding: 0.5rem;
+  }
+
+  article {
+    padding: 1rem;
+  }
+}
